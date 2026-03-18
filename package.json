@@ -1,0 +1,20 @@
+{
+  "name": "ksense-healthcare-assessment",
+  "version": "1.0.0",
+  "description": "An assessment testing GET and POST requests to an example API",
+  "homepage": "https://github.com/ZyronnSorrow/ksense-healthcare-assessment#readme",
+  "bugs": {
+    "url": "https://github.com/ZyronnSorrow/ksense-healthcare-assessment/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZyronnSorrow/ksense-healthcare-assessment.git"
+  },
+  "license": "ISC",
+  "author": "Kevin Moore",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
